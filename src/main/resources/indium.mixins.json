@@ -1,16 +1,9 @@
 {
   "required": true,
+  "minVersion": "0.8",
   "package": "link.infra.indium.mixin",
   "compatibilityLevel": "JAVA_21",
-  "client": [
-    "renderer.AccessAmbientOcclusionCalculator",
-    "renderer.MixinBlockModelRenderer",
-    "renderer.MixinItemRenderer",
-    "renderer.ItemRendererAccessor",
-    "sodium.AccessBlockRenderer",
-    "sodium.MixinBlockRenderCache",
-    "sodium.MixinChunkBuilderMeshingTask"
-  ],
+  "client": [],
   "injectors": {
     "defaultRequire": 1
   }
