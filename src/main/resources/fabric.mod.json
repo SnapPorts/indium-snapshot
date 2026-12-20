@@ -25,11 +25,7 @@
   ],
   "depends": {
     "fabricloader": ">=0.16.0",
-    "minecraft": [
-      ">=26.4-snapshot-1",
-      ">=26.4-alpha.1",
-      ">=26.3"
-    ],
+    "minecraft": "~26.4.1",
     "sodium": ">=0.6.0-",
     "fabric-renderer-api-v1": ">=3.4.0"
   }
